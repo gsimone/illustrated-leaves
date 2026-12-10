@@ -1,0 +1,26 @@
+{
+  "name": "illustrated-leaves",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@typegpu/gl": "^0.12.11",
+    "@typegpu/noise": "^0.12.1",
+    "@typegpu/three": "^0.12.2",
+    "lil-gui": "^0.21.0",
+    "three": "^0.187.0",
+    "typegpu": "^0.12.12"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "@webgpu/types": "^0.1.74",
+    "typescript": "^7.0.2",
+    "unplugin-typegpu": "^0.12.9",
+    "vite": "^8.4.2"
+  }
+}
