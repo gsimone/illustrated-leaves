@@ -1,7 +1,8 @@
 # illustrated-leaves
 
 Painterly foliage with the wind setup from Dragos Matkovski's *The Illustrated Nature*
-([80.lv breakdown](https://80.lv/articles/stylized-nature-vegetation-animation-shaders)):
+([original tweet](https://x.com/matkovskid/status/2130567692901822794),
+[80.lv breakdown](https://80.lv/articles/stylized-nature-vegetation-animation-shaders)):
 three.js WebGPU renderer, TSL materials, shader logic written in TypeScript with TypeGPU (`@typegpu/three`, `@typegpu/noise`).
 
 ```sh
